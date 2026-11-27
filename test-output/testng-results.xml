@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="4" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-11-25T10:11:31 EST" name="Default suite" finished-at="2026-11-25T10:11:35 EST" duration-ms="4410">
+    <groups>
+    </groups>
+    <test started-at="2026-11-25T10:11:31 EST" name="Default test" finished-at="2026-11-25T10:11:35 EST" duration-ms="4410">
+      <class name="com.ace_it.auto.saucedemo.testcase.LoginScenario">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:31 EST" name="launchBrowser" finished-at="2026-11-25T10:11:33 EST" duration-ms="1695" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="tc02_input_Invalid_credential(java.lang.String,java.lang.String)[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:33 EST" name="tc02_input_Invalid_credential" data-provider="login_data" finished-at="2026-11-25T10:11:33 EST" duration-ms="201" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[standard_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_input_Invalid_credential -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:33 EST" name="tearDown" finished-at="2026-11-25T10:11:33 EST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:33 EST" name="launchBrowser" finished-at="2026-11-25T10:11:34 EST" duration-ms="1119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="tc02_input_Invalid_credential(java.lang.String,java.lang.String)[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:34 EST" name="tc02_input_Invalid_credential" data-provider="login_data" finished-at="2026-11-25T10:11:34 EST" duration-ms="116" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[locked_out_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_input_Invalid_credential -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:34 EST" name="tearDown" finished-at="2026-11-25T10:11:34 EST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:34 EST" name="launchBrowser" finished-at="2026-11-25T10:11:35 EST" duration-ms="1161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="tc02_input_Invalid_credential(java.lang.String,java.lang.String)[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:35 EST" name="tc02_input_Invalid_credential" data-provider="login_data" finished-at="2026-11-25T10:11:35 EST" duration-ms="97" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[problem_user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[secret_sauce]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tc02_input_Invalid_credential -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.ace_it.auto.saucedemo.testcase.LoginScenario@30c15d8b]" started-at="2026-11-25T10:11:35 EST" name="tearDown" finished-at="2026-11-25T10:11:35 EST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.ace_it.auto.saucedemo.testcase.LoginScenario -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
